@@ -1,4 +1,4 @@
-Local Debug
+
 * Edit Chrome extension function of Tampermonkey first to allow access to local file.
 
 ```
