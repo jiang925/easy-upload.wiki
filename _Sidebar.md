@@ -1,4 +1,5 @@
-### 中文版本
+## 中文版本
+
 #### 指南
 * [如何获取ptpimg的apiKey](https://github.com/techmovie/easy-seed/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96ptpimg%E7%9A%84apiKey)
 
