@@ -18,7 +18,7 @@ In config files, what confuses is the related configuration of target site, so I
 
 * Corresponding quick search config needs to be added for a new site. See the example of config.
 
-## Config yaml example
+## Config YAML example
 
 ```
  HDHome:
