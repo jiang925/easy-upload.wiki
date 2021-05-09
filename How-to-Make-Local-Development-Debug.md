@@ -6,18 +6,18 @@ Local file access can be given to an extension at the extension management page.
 
 Now search for the Tampermonkey entry and enable the "Allow access to file URIs" checkbox.
 ```
-* `git clone git@github.com:techmovie/easy-seed.git`
+* `git clone git@github.com:techmovie/easy-upload.git`
 
-* `cd easy-seed`,run `yarn` command to installation dependencies.
+* `cd easy-upload`,run `yarn` command to installation dependencies.
 
 * run `yarn dev`, as file changes, script in `.cache` directory changes automatically.
 
-* Open a new user script in Tampermonkey extension of the browser and copy following contents into it, then change the file path of @require to the absolute path of .cache/easy-seed.user.js in your local project. When local files change,just reload the browser the changes will be effected.
+* Open a new user script in Tampermonkey extension of the browser and copy following contents into it, then change the file path of @require to the absolute path of .cache/easy-upload.user.js in your local project. When local files change,just reload the browser the changes will be effected.
 
 ```
 ==UserScript==
-// @name         easy-seed PT一键转种
-// @namespace    https://github.com/techmovie/easy-seed
+// @name         easy-upload PT一键转种
+// @namespace    https://github.com/techmovie/easy-upload
 // @version      ${version}
 // @description  ${description}
 // @author       ${author}
