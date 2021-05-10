@@ -1,6 +1,6 @@
 1. 需要有PTP或者Red的账号，按照提示注册完成。
 2. 登录https://ptpimg.me/
-3. 如果已经安装了EasySeed脚本，页面上会有一个`Save ApiKey`的按钮，点击即可保存到EasySeed的设置里。
+3. 如果已经安装了EasySeed脚本，页面上会有一个`Save ApiKey`的按钮，点击即可保存到EasyUpload的设置里。
 
 ![](https://ptpimg.me/6g6511.png)
 
