@@ -15,15 +15,14 @@ Now search for the Tampermonkey entry and enable the "Allow access to file URIs"
 * Open a new user script in Tampermonkey extension of the browser and copy following contents into it, then change the file path of @require to the absolute path of .cache/easy-upload.user.js in your local project. When local files change,just reload the browser the changes will be effected.
 
 ```
-==UserScript==
-// @name         easy-upload PT一键转种
+// ==UserScript==
+// @name         debug
 // @namespace    https://github.com/techmovie/easy-upload
 // @version      ${version}
 // @description  ${description}
 // @author       ${author}
-// @require      https://cdn.staticfile.org/jquery/1.7.1/jquery.min.js
+// @require      https://cdn.bootcss.com/jquery/1.7.1/jquery.min.js
 // @match        https://passthepopcorn.me/torrents.php?id=*
-// @match        https://uhdbits.org/torrents.php?id=*
 // @match        http://*/details.php?id=*
 // @match        https://*/details.php?id=*
 // @match        https://totheglory.im/t/*
@@ -37,23 +36,22 @@ Now search for the Tampermonkey entry and enable the "Allow access to file URIs"
 // @match        https://pt.hdpost.top/torrents/*
 // @match        https://asiancinema.me/torrents/*
 // @match        https://asiancinema.me/torrents?*
-// @match        https://aither.cc/torrents/*
-// @match        https://aither.cc/torrents?*
-// @match        https://ptpimg.me/*
 // @match        https://*/upload*
 // @match        http://*/upload*
 // @match        http://www.hd.ai/Torrents.upload
 // @match        http://www.hd.ai/Torrents.index?*
 // @match        https://broadcity.in/browse.php?imdb=*
+// @match        https://ptpimg.me
 // @grant        GM_addStyle
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_openInTab
 // @grant        GM_xmlhttpRequest
-// @license      MIT
+// @grant        GM_setClipboard
+// @require      file:///Users/YOURNAME/xxx/easy-seed/.cache/easy-upload.user.js
 // ==/UserScript==
-
 (function() {
+    'use strict';
 })();
 ```
 * run `yarn commit` to commit changes.
