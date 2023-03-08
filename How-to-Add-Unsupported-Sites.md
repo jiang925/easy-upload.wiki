@@ -1,22 +1,22 @@
 ## Site Config Rules
 
-In config files, what confuses is the related configuration of target site, so I’ll use the config example of HDHome to explain detailed config rules. The following principles need to be obeyed in site config.
+To configure a site properly, it's important to understand the related configuration for the target site. For example, let's take the HDHome config as an example to explain the rules in detail.
 
-* Yaml config files should be placed in `src/config` folder.Filename of config file should be the unique and common abbreviation of the new site.
+* YAML config files should be placed in the src/config folder with a unique and common abbreviation for the site.
 
-* The site data will be formed into a unified format after being extracted. Video attributes are divided into `category`, `videoType`, `videoCodec`, `audioCodec`, `source` and `resolution`.
+* the video attributes should be standardized into a unified format that includes `category`, `videoType`, `videoCodec`, `audioCodec`, `source`, and `resolution`.
 
-* On upload page, only `Category` selection is with multiple video attributes by default. `Category` part in Chinese sites is often a mix of video category and several other video attributes. The `Movie Remux` composed of category and videotype is an example. Generally, other attributes have definite meanings and can be directly matched with attributes defined in formed data. But there are special cases when category can be directly matched, though `VideoType` is still in multiple attributes, like in BHD. In this, the values of `Category` and `VideoType` should be swapped and filtering after this relies on category by default. 
+* While only the category selection on the upload page has multiple video attributes by default, category in Chinese sites often includes a mix of video category and other attributes. For example, the `Movie Remux` is composed of category and `videotype`. Other attributes usually have definite meanings and can be directly matched with attributes defined in the formed data. However, in special cases where category can be directly matched, but `videoType` is still in multiple attributes, like in BHD, the values of `Category` and `VideoType` should be swapped, and filtering after this relies on category by default.
 
-* By filtering with category and other attributes, you can get the unique value of type on upload page and assign value in the drop-down select element. So even if other attributes can be directly matched, the corresponding values of category should be added together with the own values of attributes, in order to filter out the unique value with category. On the upload form of HDH, for example, the option value corresponding to `2160P` is `1`. You need to set it as the initial digit in its array (IMPORTANT). The values of `Movies UHD Blu-ray` and `Movies 2160p` in type also needs to be set as the last few digits in the array, for the video resolution of these two types is 2160P. Similarly, other attributes should be config accordingly, until the unique type can be derived from the intersecting.
+* Filtering with category and other attributes can help you get the unique value of type on the upload page and assign a value in the drop-down select element. Even if other attributes can be directly matched, the corresponding values of category should be added together with the attributes to filter out the unique value with category. For instance, on the HDH upload form, the option value for 2160P is 1, which should be set as the initial digit in its array (IMPORTANT). Similarly, the values of Movies UHD Blu-ray and Movies 2160p in type should be set as the last few digits in the array since the video resolution of these two types is 2160P. Other attributes should be configured accordingly until the unique type can be derived from the intersecting.
 
-* If some of the attributes in standard data have no corresponding form to be filled into in a site, the attribute of `selector` key is no longer needed. You only need to config the `map` key, following the rule above. 
+* If some of the attributes in the standard data have no corresponding form to be filled in on a site, the attribute of the selector key is no longer needed. In this case, only the map key needs to be configured, following the above rule.
 
-* In different sites, attributes subordinated to map of different attributes may have additions or reductions. For example, in BHD, bluray is further divided into BD100, BD66, BD50, etc. In this case, just add these items into map. Corresponding processing needs to be done when handling target data in these sites.
+* Different sites may have additional or reduced sub-attributes under the map of different attributes. For instance, in BHD, bluray is further divided into BD100, BD66, BD50, etc. To account for these differences, add these items to the map and perform the corresponding processing when handling target data in these sites.
 
-* Tags needs to be checked in some Chinese sites. For now, only tags of `Mandarin`, `Chinese`, `Cantonese`, `HDR10`, `HDR10`+, `DolbyVision`, `DIY` are supported. Config the tag attribute with the corresponding CSS selector will do.
+* Tags also need to be checked in some Chinese sites, and only the tags of Mandarin, Chinese, Cantonese, HDR10, HDR10+, DolbyVision, DIY are currently supported. Configure the tag attribute with the corresponding CSS selector.
 
-* Corresponding quick search config needs to be added for a new site. See the example of config.
+* Add corresponding quick search config for a new site, following the example of config.
 
 ## Config YAML example
 
